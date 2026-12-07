@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/popfuse-playtest/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="PopFuse - a one-thumb spin-and-pop puzzle game.">
+
+  <!--
+    Phone-style viewport. `viewport-fit=cover` lays the game out underneath display
+    cutouts and the home indicator, so that `SafeArea` receives real insets.
+
+    The Flutter web engine replaces this tag at start-up with its own
+    (width=device-width, initial-scale=1.0, maximum-scale=5.0) and keeps only
+    `viewport-fit`, so `user-scalable=no` or `maximum-scale=1` would be dropped here.
+    Page zoom and scroll bounce are switched off in the style block below instead.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <!-- Brand night colour for the browser toolbar and the installed web app. -->
+  <meta name="theme-color" content="#1B1440">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="PopFuse">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>PopFuse</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    /*
+      Make taps feel native in a phone-sized browser window:
+      - touch-action: none        no pinch zoom, double-tap zoom or browser panning
+      - overscroll-behavior: none no rubber-band bounce and no pull-to-refresh
+      - overflow: hidden          the page itself never scrolls
+      The background is the top colour of the game's night gradient, so there is no
+      white flash while the Flutter engine loads.
+    */
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      overscroll-behavior: none;
+      touch-action: none;
+      background-color: #1B1440;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
